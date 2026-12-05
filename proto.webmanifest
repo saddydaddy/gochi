@@ -1,0 +1,9 @@
+{
+  "name": "GOCHI prototype",
+  "short_name": "GOCHI",
+  "start_url": "/proto.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
