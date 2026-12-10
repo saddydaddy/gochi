@@ -1,0 +1,9 @@
+{
+  "name": "GOCHI",
+  "short_name": "GOCHI",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1230",
+  "theme_color": "#0b1230"
+}

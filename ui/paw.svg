@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 130">
+  <!-- GOCHI gesture hint: a chubby cartoon paw, palm side (owner 2026-12-07: not the 90s strategy-game finger) -->
+  <defs>
+    <radialGradient id="fur" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#fff3cc"/>
+      <stop offset="0.45" stop-color="#ffd064"/>
+      <stop offset="1" stop-color="#df8a1f"/>
+    </radialGradient>
+    <radialGradient id="pad" cx="38%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#ffdbe3"/>
+      <stop offset="0.55" stop-color="#ff93a9"/>
+      <stop offset="1" stop-color="#e3607e"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.3"/></filter>
+  </defs>
+  <g stroke="#8a4f12" stroke-width="3.4" stroke-linejoin="round" fill="url(#fur)">
+    <!-- four round toes -->
+    <circle cx="22" cy="52" r="15"/>
+    <circle cx="44" cy="28" r="16"/>
+    <circle cx="76" cy="28" r="16"/>
+    <circle cx="98" cy="52" r="15"/>
+    <!-- chubby palm -->
+    <path d="M60 46 C86 46 106 68 104 92 C102 116 82 124 60 124 C38 124 18 116 16 92 C14 68 34 46 60 46 Z"/>
+  </g>
+  <!-- pink beans -->
+  <g fill="url(#pad)">
+    <ellipse cx="23" cy="54" rx="7.5" ry="8.5" transform="rotate(-25 23 54)"/>
+    <ellipse cx="44" cy="30" rx="8" ry="9.5" transform="rotate(-10 44 30)"/>
+    <ellipse cx="76" cy="30" rx="8" ry="9.5" transform="rotate(10 76 30)"/>
+    <ellipse cx="97" cy="54" rx="7.5" ry="8.5" transform="rotate(25 97 54)"/>
+    <path d="M60 72 C68 64 86 68 86 86 C86 102 72 110 60 110 C48 110 34 102 34 86 C34 68 52 64 60 72 Z"/>
+  </g>
+  <!-- glossy highlights -->
+  <g fill="#fff" filter="url(#soft)" opacity="0.8">
+    <ellipse cx="40" cy="22" rx="3" ry="4"/>
+    <ellipse cx="72" cy="22" rx="3" ry="4"/>
+    <ellipse cx="19" cy="47" rx="2.6" ry="3.4"/>
+    <ellipse cx="94" cy="47" rx="2.6" ry="3.4"/>
+    <ellipse cx="46" cy="80" rx="4.5" ry="3" transform="rotate(-25 46 80)"/>
+    <ellipse cx="30" cy="70" rx="3" ry="8" transform="rotate(35 30 70)" opacity="0.6"/>
+  </g>
+  <!-- fur tufts at the wrist -->
+  <g stroke="#b86a14" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.7">
+    <path d="M44 122 q4 5 9 4"/>
+    <path d="M76 122 q-4 5 -9 4"/>
+  </g>
+</svg>
